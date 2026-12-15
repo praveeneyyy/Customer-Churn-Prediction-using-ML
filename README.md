@@ -1,5 +1,10 @@
 # Customer Churn Prediction using Machine Learning
 
+## Deployment and evaluation notes
+
+The connected Vercel project has a successful recorded production build but no verified project domain was returned. Use the local Streamlit instructions below for model evaluation. Reported accuracy is historical; reproduce the notebook's train/test split and metrics before relying on the model.
+
+
 <div align="center">
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
